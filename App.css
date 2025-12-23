@@ -1,0 +1,244 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f7f8;
+  color: #2d3748;
+  line-height: 1.6;
+}
+
+/* =====================
+   NAVBAR (FULL WIDTH)
+===================== */
+.navbar {
+  width: 100%;
+  background: #2c7a7b;
+  padding: 16px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #e6fffa;
+}
+
+/* =====================
+   HERO (FULL SCREEN)
+===================== */
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to right, #2c7a7b, #38b2ac);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 700px;
+}
+
+.hero button {
+  margin-top: 30px;
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: #2c7a7b;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.hero button:hover {
+  background: #e6fffa;
+  color: #2c7a7b;
+}
+
+/* =====================
+   SECTIONS (FULL WIDTH)
+===================== */
+section {
+  width: 100%;
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.info,
+.campaigns,
+.volunteer {
+  width: 100%;
+}
+
+/* =====================
+   CAMPAIGNS GRID (FULL WIDTH)
+===================== */
+.card-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  color: #2c7a7b;
+  margin-bottom: 10px;
+}
+
+/* =====================
+   VOLUNTEER FORM
+===================== */
+.volunteer {
+  background: #e6fffa;
+}
+
+.volunteer-form {
+  max-width: 450px;
+  margin: 40px auto 0;
+}
+
+.volunteer-form input,
+.volunteer-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e0;
+  resize: none;
+}
+
+.volunteer-form button {
+  width: 100%;
+  padding: 14px;
+  background: #2c7a7b;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.volunteer-form button:hover {
+  background: #38b2ac;
+}
+
+/* =====================
+   FOOTER (FULL WIDTH)
+===================== */
+.footer {
+  width: 100%;
+  background: #2c7a7b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+/* Make the app container a flex column */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+/* Main content takes remaining space so footer stays at bottom */
+.main-content {
+  flex: 1;
+}
+
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .card-container {
+    gap: 20px;
+  }
+
+  .volunteer-form {
+    padding: 0 10px;
+  }
+}
